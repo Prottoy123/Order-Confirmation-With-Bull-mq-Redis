@@ -7,7 +7,7 @@ const connection = {
 
 const emailQueue = new Queue('emails', {connection});
 
-module.exports = {
+export{
     emailQueue,
     connection,
 };
