@@ -1,7 +1,7 @@
 import { Worker } from "bullmq";
 import { connection } from "./queue.js";
 
-const emailWorker = new Worker(
+const worker = new Worker(
   "emails",
   async (job) => {
     console.log("processing Email Job...", job.id, job.name, job.data);
